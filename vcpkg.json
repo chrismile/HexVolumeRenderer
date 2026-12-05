@@ -76,6 +76,12 @@
                 }
             ]
         },
+        "glfw3": {
+            "description": "GLFW3 backend support.",
+            "dependencies": [
+                "glfw3"
+            ]
+        },
         "tbb": {
             "description": "Use TBB instead of OpenMP for multi-threading",
             "dependencies": [
